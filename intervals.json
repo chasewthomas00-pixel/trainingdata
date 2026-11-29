@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:40:17.047923",
+  "generated_at": "2026-11-29T02:39:53.365581",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -712,6 +712,72 @@
           "avg_hr": 152,
           "max_hr": 161,
           "avg_cadence": 82.954544,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i215898285",
+      "date": "2026-11-28",
+      "start_datetime": "2026-11-28T20:51:56",
+      "type": "Run",
+      "name": "Columbus Running",
+      "interval_summary": [
+        "4x 8m39s 156bpm",
+        "1x 6m45s 159bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "519s@156bpm84rpm",
+          "duration_secs": 519,
+          "avg_hr": 151,
+          "max_hr": 159,
+          "avg_cadence": 83.25487,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 151,
+          "max_hr": 151,
+          "avg_cadence": 84.0,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "519s@156bpm84rpm",
+          "duration_secs": 536,
+          "avg_hr": 153,
+          "max_hr": 160,
+          "avg_cadence": 83.32649,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "519s@156bpm84rpm",
+          "duration_secs": 500,
+          "avg_hr": 160,
+          "max_hr": 187,
+          "avg_cadence": 84.312,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "519s@156bpm84rpm",
+          "duration_secs": 519,
+          "avg_hr": 158,
+          "max_hr": 167,
+          "avg_cadence": 83.34875,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "405s@159bpm84rpm",
+          "duration_secs": 405,
+          "avg_hr": 159,
+          "max_hr": 165,
+          "avg_cadence": 83.57037,
           "zone": 1
         }
       ]
