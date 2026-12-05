@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:58:24.932132",
+  "generated_at": "2026-12-05T23:05:16.384140",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -940,6 +940,28 @@
           "max_hr": 196,
           "avg_cadence": 82.9819,
           "zone": 3
+        }
+      ]
+    },
+    {
+      "activity_id": "i218824011",
+      "date": "2026-12-05",
+      "start_datetime": "2026-12-05T15:36:16",
+      "type": "Ride",
+      "name": "Columbus Road Cycling",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 723,
+          "avg_power": 69,
+          "max_power": 275,
+          "avg_hr": 134,
+          "max_hr": 157,
+          "avg_cadence": 50.11059,
+          "zone": 1,
+          "training_load": 2.0378082,
+          "decoupling": 5.081053
         }
       ]
     }
