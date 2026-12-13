@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:28:18.637167",
+  "generated_at": "2026-12-13T23:03:12.495250",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -893,6 +893,74 @@
           "avg_hr": 144,
           "max_hr": 144,
           "avg_cadence": 81.0,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i222356006",
+      "date": "2026-12-13",
+      "start_datetime": "2026-12-13T16:35:54",
+      "type": "VirtualRun",
+      "name": "Treadmill Running",
+      "interval_summary": [
+        "4x 8m27s 152bpm",
+        "1x 16m17s 152bpm",
+        "1x 28s 157bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "507s@152bpm80rpm",
+          "duration_secs": 511,
+          "avg_hr": 139,
+          "max_hr": 149,
+          "avg_cadence": 80.95499,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "507s@152bpm80rpm",
+          "duration_secs": 498,
+          "avg_hr": 152,
+          "max_hr": 164,
+          "avg_cadence": 80.63253,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "977s@152bpm80rpm",
+          "duration_secs": 977,
+          "avg_hr": 152,
+          "max_hr": 163,
+          "avg_cadence": 79.55701,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "507s@152bpm80rpm",
+          "duration_secs": 508,
+          "avg_hr": 158,
+          "max_hr": 166,
+          "avg_cadence": 79.41929,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "507s@152bpm80rpm",
+          "duration_secs": 510,
+          "avg_hr": 159,
+          "max_hr": 167,
+          "avg_cadence": 79.09804,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "28s@157bpm79rpm",
+          "duration_secs": 28,
+          "avg_hr": 157,
+          "max_hr": 162,
+          "avg_cadence": 79.07143,
           "zone": 1
         }
       ]
