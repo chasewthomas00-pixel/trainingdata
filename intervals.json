@@ -1,78 +1,10 @@
 {
-  "generated_at": "2026-12-18T21:01:13.245027",
+  "generated_at": "2026-12-19T00:33:42.078461",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i218438280",
-      "date": "2026-12-04",
-      "start_datetime": "2026-12-04T19:50:59",
-      "type": "Run",
-      "name": "Favorite weather alert \u26a0\ufe0f",
-      "interval_summary": [
-        "1x 5m2s 145bpm",
-        "2x 6m16s 187bpm",
-        "1x 2s 196bpm",
-        "1x 3m41s 172bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "302s@145bpm86rpm",
-          "duration_secs": 302,
-          "avg_hr": 145,
-          "max_hr": 156,
-          "avg_cadence": 85.900665,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "376s@187bpm86rpm",
-          "duration_secs": 387,
-          "avg_hr": 179,
-          "max_hr": 192,
-          "avg_cadence": 87.15762,
-          "zone": 3
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1,
-          "avg_hr": 191,
-          "max_hr": 191,
-          "avg_cadence": 86.0,
-          "zone": 5
-        },
-        {
-          "type": "WORK",
-          "label": "376s@187bpm86rpm",
-          "duration_secs": 365,
-          "avg_hr": 195,
-          "max_hr": 199,
-          "avg_cadence": 85.60548,
-          "zone": 5
-        },
-        {
-          "type": "WORK",
-          "label": "2s@196bpm83rpm",
-          "duration_secs": 2,
-          "avg_hr": 196,
-          "max_hr": 197,
-          "avg_cadence": 82.5,
-          "zone": 6
-        },
-        {
-          "type": "WORK",
-          "label": "221s@172bpm83rpm",
-          "duration_secs": 221,
-          "avg_hr": 172,
-          "max_hr": 196,
-          "avg_cadence": 82.9819,
-          "zone": 3
-        }
-      ]
-    },
     {
       "activity_id": "i218824011",
       "date": "2026-12-05",
@@ -922,6 +854,55 @@
           "zone": 2,
           "training_load": 4.5310364,
           "decoupling": 35.90479
+        }
+      ]
+    },
+    {
+      "activity_id": "i224630457",
+      "date": "2026-12-18",
+      "start_datetime": "2026-12-18T13:29:14",
+      "type": "Run",
+      "name": "North Ogden Running",
+      "interval_summary": [
+        "3x 9m5s 159bpm",
+        "1x 22s 162bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "545s@159bpm83rpm",
+          "duration_secs": 548,
+          "avg_hr": 152,
+          "max_hr": 166,
+          "avg_cadence": 83.25365,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "545s@159bpm83rpm",
+          "duration_secs": 546,
+          "avg_hr": 160,
+          "max_hr": 171,
+          "avg_cadence": 83.35165,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "545s@159bpm83rpm",
+          "duration_secs": 542,
+          "avg_hr": 165,
+          "max_hr": 172,
+          "avg_cadence": 82.935425,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "22s@162bpm83rpm",
+          "duration_secs": 22,
+          "avg_hr": 162,
+          "max_hr": 165,
+          "avg_cadence": 82.63636,
+          "zone": 2
         }
       ]
     }
