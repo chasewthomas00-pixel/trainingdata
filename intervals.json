@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:09:55.591212",
+  "generated_at": "2026-12-19T23:05:31.133155",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -903,6 +903,92 @@
           "max_hr": 165,
           "avg_cadence": 82.63636,
           "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i225051806",
+      "date": "2026-12-19",
+      "start_datetime": "2026-12-19T12:47:09",
+      "type": "Run",
+      "name": "1h45 long aerobic run",
+      "interval_summary": [
+        "4x 9m18s 152bpm",
+        "1x 7m57s 167bpm",
+        "1x 6m3s 193bpm",
+        "1x 6m10s 163bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "558s@152bpm83rpm",
+          "duration_secs": 581,
+          "avg_hr": 147,
+          "max_hr": 160,
+          "avg_cadence": 82.693634,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "558s@152bpm83rpm",
+          "duration_secs": 558,
+          "avg_hr": 150,
+          "max_hr": 153,
+          "avg_cadence": 82.207886,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "558s@152bpm83rpm",
+          "duration_secs": 546,
+          "avg_hr": 154,
+          "max_hr": 161,
+          "avg_cadence": 82.41209,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "558s@152bpm83rpm",
+          "duration_secs": 545,
+          "avg_hr": 156,
+          "max_hr": 167,
+          "avg_cadence": 82.798164,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "477s@167bpm83rpm",
+          "duration_secs": 477,
+          "avg_hr": 167,
+          "max_hr": 184,
+          "avg_cadence": 83.44864,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "363s@193bpm83rpm",
+          "duration_secs": 363,
+          "avg_hr": 193,
+          "max_hr": 200,
+          "avg_cadence": 83.41598,
+          "zone": 5
+        },
+        {
+          "type": "WORK",
+          "label": "370s@163bpm78rpm",
+          "duration_secs": 370,
+          "avg_hr": 163,
+          "max_hr": 196,
+          "avg_cadence": 78.389244,
+          "zone": 2
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 153,
+          "max_hr": 153,
+          "avg_cadence": 82.0,
+          "zone": 1
         }
       ]
     }
