@@ -1,98 +1,10 @@
 {
-  "generated_at": "2026-12-19T23:05:31.133155",
+  "generated_at": "2026-12-20T01:57:41.594690",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i218824011",
-      "date": "2026-12-05",
-      "start_datetime": "2026-12-05T15:36:16",
-      "type": "Ride",
-      "name": "Columbus Road Cycling",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 723,
-          "avg_power": 69,
-          "max_power": 275,
-          "avg_hr": 134,
-          "max_hr": 157,
-          "avg_cadence": 50.11059,
-          "zone": 1,
-          "training_load": 2.0378082,
-          "decoupling": 5.081053
-        }
-      ]
-    },
-    {
-      "activity_id": "i218858122",
-      "date": "2026-12-05",
-      "start_datetime": "2026-12-05T20:01:57",
-      "type": "Run",
-      "name": "Columbus Running",
-      "interval_summary": [
-        "4x 10m33s 140bpm",
-        "1x 4m16s 142bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "633s@140bpm84rpm",
-          "duration_secs": 691,
-          "avg_hr": 137,
-          "max_hr": 150,
-          "avg_cadence": 85.75407,
-          "zone": 1
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1,
-          "avg_hr": 144,
-          "max_hr": 144,
-          "avg_cadence": 85.0,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "633s@140bpm84rpm",
-          "duration_secs": 586,
-          "avg_hr": 140,
-          "max_hr": 147,
-          "avg_cadence": 83.607506,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "633s@140bpm84rpm",
-          "duration_secs": 617,
-          "avg_hr": 142,
-          "max_hr": 149,
-          "avg_cadence": 82.95624,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "633s@140bpm84rpm",
-          "duration_secs": 636,
-          "avg_hr": 142,
-          "max_hr": 152,
-          "avg_cadence": 82.723274,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "256s@142bpm84rpm",
-          "duration_secs": 256,
-          "avg_hr": 142,
-          "max_hr": 149,
-          "avg_cadence": 83.515625,
-          "zone": 1
-        }
-      ]
-    },
     {
       "activity_id": "i219308033",
       "date": "2026-12-06",
