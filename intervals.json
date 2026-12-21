@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:05:49.688332",
+  "generated_at": "2026-12-21T23:36:32.973643",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -923,6 +923,28 @@
           "zone": 2,
           "training_load": 45.164528,
           "decoupling": 1.1329423
+        }
+      ]
+    },
+    {
+      "activity_id": "i226102482",
+      "date": "2026-12-21",
+      "start_datetime": "2026-12-21T15:04:11",
+      "type": "VirtualRide",
+      "name": "Zwift - The Watopia 150! in Watopia",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 9139,
+          "avg_power": 157,
+          "max_power": 270,
+          "avg_hr": 138,
+          "max_hr": 161,
+          "avg_cadence": 64.05202,
+          "zone": 2,
+          "training_load": 111.51241,
+          "decoupling": -6.4480667
         }
       ]
     }
