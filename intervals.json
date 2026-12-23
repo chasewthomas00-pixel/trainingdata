@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:52:03.436699",
+  "generated_at": "2026-12-23T05:40:37.173124",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -754,6 +754,110 @@
           "zone": 2,
           "training_load": 111.51241,
           "decoupling": -6.4480667
+        }
+      ]
+    },
+    {
+      "activity_id": "i226634101",
+      "date": "2026-12-22",
+      "start_datetime": "2026-12-22T16:05:10",
+      "type": "VirtualRun",
+      "name": "3x8min half-marathon tempo",
+      "interval_summary": [
+        "5x 8m7s 166bpm",
+        "2x 18s 167bpm",
+        "1x 6m8s 194bpm",
+        "1x 41s 175bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "487s@166bpm84rpm",
+          "duration_secs": 503,
+          "avg_hr": 152,
+          "max_hr": 166,
+          "avg_cadence": 83.491936,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "487s@166bpm84rpm",
+          "duration_secs": 479,
+          "avg_hr": 168,
+          "max_hr": 175,
+          "avg_cadence": 85.52192,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "487s@166bpm84rpm",
+          "duration_secs": 479,
+          "avg_hr": 167,
+          "max_hr": 175,
+          "avg_cadence": 84.96868,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "18s@167bpm84rpm",
+          "duration_secs": 17,
+          "avg_hr": 161,
+          "max_hr": 162,
+          "avg_cadence": 84.94118,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "487s@166bpm84rpm",
+          "duration_secs": 482,
+          "avg_hr": 169,
+          "max_hr": 177,
+          "avg_cadence": 84.96058,
+          "zone": 2
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 169,
+          "max_hr": 169,
+          "avg_cadence": 84.0,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "18s@167bpm84rpm",
+          "duration_secs": 19,
+          "avg_hr": 172,
+          "max_hr": 174,
+          "avg_cadence": 83.68421,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "368s@194bpm84rpm",
+          "duration_secs": 368,
+          "avg_hr": 194,
+          "max_hr": 205,
+          "avg_cadence": 84.334236,
+          "zone": 5
+        },
+        {
+          "type": "WORK",
+          "label": "487s@166bpm84rpm",
+          "duration_secs": 491,
+          "avg_hr": 173,
+          "max_hr": 204,
+          "avg_cadence": 83.1833,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "41s@175bpm83rpm",
+          "duration_secs": 41,
+          "avg_hr": 175,
+          "max_hr": 177,
+          "avg_cadence": 82.82927,
+          "zone": 3
         }
       ]
     }
