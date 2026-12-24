@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:27:59.608742",
+  "generated_at": "2026-12-24T23:43:59.105012",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -998,6 +998,65 @@
           "avg_cadence": 70.38948,
           "zone": 1,
           "training_load": 12.154439
+        }
+      ]
+    },
+    {
+      "activity_id": "i227480710",
+      "date": "2026-12-24",
+      "start_datetime": "2026-12-24T15:31:47",
+      "type": "Run",
+      "name": "North Ogden Running",
+      "interval_summary": [
+        "1x 10m13s 158bpm",
+        "3x 8m24s 166bpm",
+        "1x 65s 176bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "613s@158bpm78rpm",
+          "duration_secs": 613,
+          "avg_hr": 158,
+          "max_hr": 173,
+          "avg_cadence": 77.94463,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "504s@166bpm83rpm",
+          "duration_secs": 504,
+          "avg_hr": 159,
+          "max_hr": 169,
+          "avg_cadence": 83.50595,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "504s@166bpm83rpm",
+          "duration_secs": 499,
+          "avg_hr": 167,
+          "max_hr": 176,
+          "avg_cadence": 83.428856,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "504s@166bpm83rpm",
+          "duration_secs": 508,
+          "avg_hr": 172,
+          "max_hr": 184,
+          "avg_cadence": 82.65945,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "65s@176bpm80rpm",
+          "duration_secs": 65,
+          "avg_hr": 176,
+          "max_hr": 182,
+          "avg_cadence": 80.30769,
+          "zone": 3
         }
       ]
     }
