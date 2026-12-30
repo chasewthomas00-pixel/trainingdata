@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:47:15.682475",
+  "generated_at": "2026-12-30T11:42:06.622663",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -1008,6 +1008,28 @@
           "zone": 2,
           "training_load": 45.140934,
           "decoupling": -5.264279
+        }
+      ]
+    },
+    {
+      "activity_id": "i229714514",
+      "date": "2026-12-29",
+      "start_datetime": "2026-12-29T22:26:25",
+      "type": "VirtualRide",
+      "name": "Zwift - New Workout",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 5500,
+          "avg_power": 158,
+          "max_power": 188,
+          "avg_hr": 142,
+          "max_hr": 161,
+          "avg_cadence": 69.616,
+          "zone": 2,
+          "training_load": 66.516945,
+          "decoupling": -4.5076666
         }
       ]
     }
