@@ -1,85 +1,10 @@
 {
-  "generated_at": "2026-12-31T21:17:47.051447",
+  "generated_at": "2027-01-01T02:02:29.008233",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i224254331",
-      "date": "2026-12-17",
-      "start_datetime": "2026-12-17T16:23:21",
-      "type": "Run",
-      "name": "North Ogden Running",
-      "interval_summary": [
-        "5x 10m16s 160bpm",
-        "1x 2m26s 154bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "616s@160bpm81rpm",
-          "duration_secs": 694,
-          "avg_hr": 153,
-          "max_hr": 170,
-          "avg_cadence": 75.465416,
-          "zone": 1
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1,
-          "avg_hr": 153,
-          "max_hr": 153,
-          "avg_cadence": 80.0,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "616s@160bpm81rpm",
-          "duration_secs": 585,
-          "avg_hr": 153,
-          "max_hr": 180,
-          "avg_cadence": 81.617096,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "616s@160bpm81rpm",
-          "duration_secs": 610,
-          "avg_hr": 167,
-          "max_hr": 192,
-          "avg_cadence": 81.34426,
-          "zone": 2
-        },
-        {
-          "type": "WORK",
-          "label": "616s@160bpm81rpm",
-          "duration_secs": 638,
-          "avg_hr": 166,
-          "max_hr": 184,
-          "avg_cadence": 81.30721,
-          "zone": 2
-        },
-        {
-          "type": "WORK",
-          "label": "616s@160bpm81rpm",
-          "duration_secs": 553,
-          "avg_hr": 161,
-          "max_hr": 179,
-          "avg_cadence": 82.89512,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "146s@154bpm83rpm",
-          "duration_secs": 146,
-          "avg_hr": 154,
-          "max_hr": 159,
-          "avg_cadence": 82.9726,
-          "zone": 1
-        }
-      ]
-    },
     {
       "activity_id": "i224599614",
       "date": "2026-12-18",
@@ -977,6 +902,28 @@
           "zone": 2,
           "training_load": 196.90327,
           "decoupling": 0.77196485
+        }
+      ]
+    },
+    {
+      "activity_id": "i230605732",
+      "date": "2026-12-31",
+      "start_datetime": "2026-12-31T14:19:31",
+      "type": "VirtualRide",
+      "name": "Rapha 500 \ud83e\udee9",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 10069,
+          "avg_power": 160,
+          "max_power": 185,
+          "avg_hr": 148,
+          "max_hr": 165,
+          "avg_cadence": 71.0554,
+          "zone": 2,
+          "training_load": 123.095894,
+          "decoupling": -0.3102412
         }
       ]
     }
